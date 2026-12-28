@@ -21,8 +21,6 @@
   - [How to draw](#en-controls)
   - [Important Information](#en-important)
 
-**GitHub:** https://github.com/Markraft3/Xaero-Drawing-Tool/
-
 ---
 
 ​
@@ -169,8 +167,6 @@
 
 Я не очень активен, поэтому могу долго отвечать на ваши сообщения.
 
-**GitHub:** https://github.com/Markraft3/Xaero-Drawing-Tool/
-
 [Наверх](#startofpage)
 
 ---
@@ -313,8 +309,6 @@ The mod does **NOT** save drawings between sessions yet. This feature will be ad
 The mod may contain bugs and other issues. If you encounter any, please report them in the **Issues** tab on my GitHub page.
 
 This mod is in no way affiliated with the developer Xaero! It is merely an add-on for his mod!
-
-**GitHub:** https://github.com/Markraft3/Xaero-Drawing-Tool/
 
 [Back to top](#startofpage)
 
