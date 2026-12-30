@@ -159,8 +159,6 @@
 
 ## 5. Важная информация
 
-Мод пока что **НЕ сохраняет рисунки между игровыми сессиями**. Эта функция будет добавлена в будущих обновлениях.
-
 Этот мод никак не связан с разрабодчиком Xaero! это лишь дополнение к его моду!
 
 В моде могут встречаться ошибки и недочёты. Если вы обнаружили проблему, сообщите о ней во вкладке **Issues** на моей странице GitHub.
@@ -303,8 +301,6 @@ To resume drawing, simply click the pencil icon again.
 <h3 id="en-important"></h3>
 
 ## 5. Important Information
-
-The mod does **NOT** save drawings between sessions yet. This feature will be added in future updates.
 
 The mod may contain bugs and other issues. If you encounter any, please report them in the **Issues** tab on my GitHub page.
 
