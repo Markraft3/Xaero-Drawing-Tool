@@ -1,29 +1,26 @@
-<h3 id="startofpage">Navigation / Навигация</h3>
 
-- **Русский**
-  - [Как пользоваться](#ru-usage)
+- [**Русский**](#ru)
+  - [Как начать пользоваться](#ru-stus)
   - [Панель инструментов](#ru-toolbar)
   - [Настройки](#ru-settings)
-    - [Толщина обводки](#ru-outline)
-    - [Световые столбы](#ru-beams)
-    - [Высота световых столбов](#ru-beam-height)
-    - [Дальность видимости](#ru-render-distance)
-  - [Как рисовать](#ru-controls)
-  - [Важная информация](#ru-important)
-- **English**
-  - [How to Use](#en-usage)
+    - [Мир](#ru-sett-world)
+    - [Прочее](#ru-sett-more)
+	  - [Инструменты в мире](#ru-sett-more-tiw)
+    - [Сохранение](#ru-sett-s)
+	  - [Управление сохранениями](#ru-sm)
+  - [Как рисовать и сочетания клавиш](#ru-htdakb)
+  - [Важная информация](#ru-imp)
+- [**English**](#en)
+  - [Getting started](#en-stus)
   - [Toolbar](#en-toolbar)
   - [Settings](#en-settings)
-    - [Outline Thickness](#en-outline)
-    - [Light Beams](#en-beams)
-    - [Light Beam Height](#en-beam-height)
-    - [Render Distance](#en-render-distance)
-  - [How to draw](#en-controls)
-  - [Important Information](#en-important)
-
----
-
-​
+    - [World](#en-sett-world)
+    - [Miscellaneous](#en-sett-more)
+	  - [In-game tools](#en-sett-more-tiw)
+    - [Saving](#en-sett-s)
+	  - [Drawing management](#en-sm)
+  - [How to draw and keyboard shortcuts](#en-htdakb)
+  - [Important Information](#en-imp)
 
 ​
 
@@ -31,119 +28,86 @@
 
 ​
 
-<h2 id="ru">РУССКИЙ</h2>
+​
+<h2 id="ru"></h2>
+
+# РУССКИЙ
 
 Мод создан с помощью Claude AI.
 
 Этот мод позволяет вам рисовать на карте Xaero!
 
-<h3 id="ru-usage"></h3>
 
-## 1. Как пользоваться
+<h2 id="ru-stus"></h2>
+
+## 1. Как начать пользоваться
 
 Откройте Xaero's World Map.
-
 Справа есть панель инструментов, на самом её верху есть карандаш. Нажмите его.
 
-![](https://cdn.modrinth.com/data/cached_images/6b2f909ed161a343ad06516bf01feb4e8d4a0712.png)
 
-После этого откроется панель инструментов мода.
-
-<h3 id="ru-toolbar"></h3>
+<h2 id="ru-toolbar"></h2>
 
 ## 2. Панель инструментов
 
-![](https://cdn.modrinth.com/data/cached_images/4b56b80320c58a0bc38d487ae0575133541dbfd7.png)
-
 - **Шестерёнка:** открыть настройки.
+- **Файл:** открыть управление сохранениями
 - **Мусорка:** очистить всё, что вы нарисовали.
 - **Глаз:** переключить отображение нарисованного в мире Minecraft.
 - **Палитра:** настроить цвет, которым вы будете рисовать. Также можно настроить прозрачность.
-
-![](https://cdn.modrinth.com/data/cached_images/cac6e42cd5cd91e93625b9d5e100e40a306aed59.png)
-
 - **Карандаш:** инструмент, которым вы рисуете.
 
-<h3 id="ru-settings"></h3>
+
+<h2 id="ru-settings"></h2>
 
 ## 3. Настройки
 
 Настройки мода имеют следующий вид:
 
-![](https://cdn.modrinth.com/data/cached_images/bee75206dfd363a63d3d9abd1804e2820d2f5516.png)
+Если у вас установлен мод YACL(yet another cloth config) или он встроен в один из ваших модов, настройки будут иметь такой вид:
 
-Если у вас установлен YACL (Yet Another Config Lib) или он встроен в один из ваших модов, настройки будут выглядеть так:
+Далее будут приводиться картинки настроек именно с видом YACL там, где он используется для настройки.
 
-![](https://cdn.modrinth.com/data/cached_images/69668ce7396ec48c636d61a97005a443f2f33001_0.webp)
+вот все возможные настройки:
 
-<h3 id="ru-outline"></h3>
+<h2 id="ru-sett-world"></h2>
 
-### 3.1. Толщина обводки
+### 1) Мир
+  - Толщина обводки блока краски [0.01-0.20-заливка]
+  - Световые столбы [переключатель]
+  - Световые столбы со своей прозрачностью(иначе используют прозрачность 50%) [переключатель]
+  - Высота Световых столбов [64-512]
+  - Дальность видимости блоков краски или Световых столбов(измеряется в чанках)(блоки краски нельзя увидеть дальше дальности прорисовки) [по дальности прорисовки-1-64-неограниченно]
+  - Срез у камеры(точнее, на каком расстоянии от камеры, часть краски отсекается) [0.00-3.00]
+  - Способ среза [классический/по радиусу]
+  - Рисовать поверх облаков [переключатель]
 
-Настройка определяет толщину блока краски. При выборе максимального значения блок полностью закрашивается.
+<h2 id="ru-sett-more"></h2>
 
-**1) 0.04**
+### 2) Прочее
+  - Отображать краску на миникарте(Xaeros Minimap) [переключатель]
+  - Палитра как инструмент(т.е не отключает кисть при настройке цвета) [переключатель]
+  - Панель инструментов в режиме F1 (для справки: F1 скрывает UI) [не перемещать/переместить в угол/переместить к стороне)
+  - Краска не перекрывает краску [переключатель]
+  - Отключить совместимость с Distant Horizons(влияет на производительность) [переключатель]
+  - Инструменты в игре [кнопка открывающая панель настройки "инструментов в игре"]
+    - Инструменты в мире<h3 id="ru-sett-more-tiw"></h3>
+      - Справка
 
-![](https://cdn.modrinth.com/data/cached_images/68aa56ae665c7284e21f84d2aebaaffc10354083.png)
-![](https://cdn.modrinth.com/data/cached_images/b0a944a3349eeb2deaa533aba1a26c8d49d07a8c.png)
+<h2 id="ru-sett-s"></h2>
 
-**2) 0.19**
+### 3) Сохранение
+  - Сохранять рисунки автоматически [переключатель]
+  - Автосохранение на серверах [переключатель]
+  - Автосохранение в своих мирах [переключатель]
+  - Убрать кнопку рисунков с панели инструментов [переключатель]
+  - Какое сохранение активируется при входе на сервер или в свой мир [автоматически активировать рисунок закрепленный за сервером, если есть/каждый раз при входе на какой-либо сервер создавать новый файл рисунка(не закрепленный ни за каким сервером и имеющий название текущего сервера)/каждый раз при входе на какой-либо сервер создавать новый файл рисунка с единым рисунком на все миры сервера]
+  - Управление рисунками [кнопка открывающая панель "Управление рисунками"]
+    - Управление рисунками<h2 id="ru-sm"></h2>
 
-![](https://cdn.modrinth.com/data/cached_images/2f1290927cfebba3f5c36fe147e4c7049765bd26.png)
-![](https://cdn.modrinth.com/data/cached_images/5dbdd2097006f8089c3788d7b9cc63b3d268b29f.png)
+<h2 id="ru-htdakb"></h2>
 
-**3) Максимум (сплошная заливка)**
-
-![](https://cdn.modrinth.com/data/cached_images/10853219acbbb052d0c3d058932208d4d91461ef.png)
-![](https://cdn.modrinth.com/data/cached_images/e2c31d0d1ca4998c3ace7b989b1ba36370b07134.png)
-
-<h3 id="ru-beams"></h3>
-
-### 3.2. Световые столбы
-
-Настройка переключается между состояниями ВКЛ/ВЫКЛ.
-
-Когда функция включена, на месте блока краски появляется полупрозрачный столб, устремляющийся вверх. Настроенная прозрачность игнорируется: на столб влияет только его цвет.
-
-Столбы видны сквозь облака.
-
-![](https://cdn.modrinth.com/data/cached_images/08f96afd17fcbdaaaef65b5919023480e70d9748.png)
-![](https://cdn.modrinth.com/data/cached_images/6bb4f43b0f2652d23acff14bb86faa8e67e44ae7.png)
-
-<h3 id="ru-beam-height"></h3>
-
-### 3.3. Высота световых столбов
-
-![](https://cdn.modrinth.com/data/cached_images/e16c429d9219236ac22b8f8b9307f0ae27bb9fee.png)
-
-Настройка влияет на высоту, до которой поднимаются столбы. Можно выбрать значения от 64 до 512.
-
-Ниже приведён пример того, как выглядит столб при небольшой высоте:
-
-![](https://cdn.modrinth.com/data/cached_images/7dfc4c29639e3537121f28611c80614d72bf2533.png)
-![](https://cdn.modrinth.com/data/cached_images/d76e835cecf53f57236ea0c69c171663178ac848_0.webp)
-
-<h3 id="ru-render-distance"></h3>
-
-### 3.4. Дальность видимости
-
-Эта настройка определяет, на каком расстоянии от вас (в чанках) будут видны блоки краски и световые столбы.
-
-Ниже приведено сравнение:
-
-**1) Большая дальность**
-
-![](https://cdn.modrinth.com/data/cached_images/d2f1b6913a8ea4c9d4d2d2d96e5b31c8712ee420.png)
-![](https://cdn.modrinth.com/data/cached_images/dee92e6ab4e9c7f9e0c598278f6fe1253f318476_0.webp)
-
-**2) Маленькая дальность**
-
-![](https://cdn.modrinth.com/data/cached_images/c2c20edb5fa19575478ca4e03a20922113fdcf60.png)
-![](https://cdn.modrinth.com/data/cached_images/af472a601b52896a8d750ca1526d43e928a15417_0.webp)
-
-<h3 id="ru-controls"></h3>
-
-## 4. Как рисовать
+## 4. Как рисовать и сочетания клавиш
 
 Чтобы взаимодействовать с картой, выберите инструмент **«Карандаш»**, затем используйте следующие действия:
 
@@ -151,11 +115,9 @@
 - **ПКМ:** зажмите, чтобы стирать нарисованное.
 - **CTRL + прокрутка колёсика мыши:** изменить толщину карандаша. При зажатом CTRL вокруг курсора отображается его радиус.
 
-Вы не можете рисовать, пока открыта палитра. Это может измениться в будущих обновлениях мода.
+Вы также можете использовать ctrl+колесико мыши когда инструмент в нужной руке(чтоб определить какая рука нужная, см. "Инструменты в мире">"справка")
 
-Чтобы продолжить рисовать, снова нажмите на карандаш.
-
-<h3 id="ru-important"></h3>
+<h2 id="ru-imp"></h2>
 
 ## 5. Важная информация
 
@@ -165,8 +127,6 @@
 
 Я не очень активен, поэтому могу долго отвечать на ваши сообщения.
 
-[Наверх](#startofpage)
-
 ---
 
 ​
@@ -175,137 +135,103 @@
 
 ​
 
-<h2 id="english">ENGLISH</h2>
+​
 
-Mod created with the help of Claude AI.
+<h2 id="en"></h2>
 
-This mod allows you to draw on Xaero's map!
+# English
 
-<h3 id="en-usage"></h3>
+The mod was created with the help of Claude AI.
 
-## 1. How to Use
+This mod allows you to draw on the Xaero map!
+
+
+<h2 id="en-stus"></h2>
+
+## 1. Getting Started
 
 Open Xaero's World Map.
 
-There is a toolbar on the right, at the very top of it you’ll find a pencil. Click on it.
+There is a toolbar on the right side. At the very top of it, you will find a pencil icon. Click it.
 
-![](https://cdn.modrinth.com/data/cached_images/6b2f909ed161a343ad06516bf01feb4e8d4a0712.png)
 
-After that, the mod's toolbar will open.
-
-<h3 id="en-toolbar"></h3>
+<h2 id="en-toolbar"></h2>
 
 ## 2. Toolbar
 
-![](https://cdn.modrinth.com/data/cached_images/4b56b80320c58a0bc38d487ae0575133541dbfd7.png)
+- **Gear:** Open settings.
+- **File:** Open the save management menu.
+- **Trash Can:** Clear everything you have drawn.
+- **Eye:** Toggle the visibility of your drawings in the Minecraft world.
+- **Palette:** Configure the color you want to draw with. You can also adjust its opacity.
+- **Pencil:** The drawing tools
 
-- **Gear:** Opens the settings.
-- **Trash can:** Clears everything you have drawn.
-- **Eye:** Toggles whether your drawings are displayed in your Minecraft world.
-- **Palette:** Allows you to change the drawing color. You can also adjust its opacity.
 
-![](https://cdn.modrinth.com/data/cached_images/cac6e42cd5cd91e93625b9d5e100e40a306aed59.png)
-
-- **Pencil:** The tool you use to draw.
-
-<h3 id="en-settings"></h3>
+<h2 id="en-settings"></h2>
 
 ## 3. Settings
 
 The mod's settings look like this:
 
-![](https://cdn.modrinth.com/data/cached_images/bee75206dfd363a63d3d9abd1804e2820d2f5516.png)
+If you have the YACL (Yet Another Config Lib) mod installed, or if it is included in one of your other mods, the settings will look like this:
 
-If you have YACL (Yet Another Config Lib) installed, either separately or as a dependency of another mod, the settings will look like this:
+The screenshots below will show the settings using the YACL interface wherever it is used for configuration.
 
-![](https://cdn.modrinth.com/data/cached_images/69668ce7396ec48c636d61a97005a443f2f33001_0.webp)
+Here are all the available settings:
 
-<h3 id="en-outline"></h3>
+<h2 id="en-sett-world"></h2>
 
-### 3.1. Outline Thickness
+### 1) World
+- Block Outline Thickness [0.01–0.20–Filled]
+- Light Beams [Toggle]
+- Light Beams Use Their Own Opacity (otherwise, they use 50% opacity) [Toggle]
+- Light Beam Height [64–512]
+- Render Distance for Paint Blocks or Light Beams (measured in chunks; paint blocks cannot be seen beyond the render distance) [Render Distance–1–64–Unlimited]
+- Camera Clipping (more precisely, the distance from the camera at which parts of the paint are clipped) [0.00–3.00]
+- Clipping Method [Classic / Radial]
+- Render Above Clouds [Toggle]
 
-Adjusts the thickness of painted blocks. At the maximum setting, a block is completely filled in.
+<h2 id="en-sett-more"></h2>
 
-**1) 0.04**
+### 2) Miscellaneous
+- Display Paint on the Minimap (Xaero's Minimap) [Toggle]
+- Palette as a Tool (does not deactivate the brush when changing colors) [Toggle]
+- Toolbar in F1 Mode (for reference: F1 hides the UI) [Do Not Move / Move to Corner / Move to Side]
+- Paint Does Not Overlap Other Paint [Toggle]
+- Disable Distant Horizons Compatibility (affects performance) [Toggle]
+- In-Game Tools [Button that opens the "In-Game Tools" configuration menu]
+  - In-Game Tools<h2 id="en-sett-more-tiw"></h2>
+    - Help
 
-![](https://cdn.modrinth.com/data/cached_images/68aa56ae665c7284e21f84d2aebaaffc10354083.png)
-![](https://cdn.modrinth.com/data/cached_images/b0a944a3349eeb2deaa533aba1a26c8d49d07a8c.png)
+<h2 id="en-sett-s"></h2>
 
-**2) 0.19**
+### 3) Saving
+- Automatically Save Drawings [Toggle]
+- Auto-Save on Servers [Toggle]
+- Auto-Save in Singleplayer Worlds [Toggle]
+- Remove the Drawings Button from the Toolbar [Toggle]
+- Which Save to Activate When Joining a Server or Entering a Singleplayer World [Automatically activate the drawing assigned to the server, if one exists/Create a new drawing file every time you join a server (not assigned to any server and named after the current server)/Create a new drawing file every time you join a server, using the same drawing across all worlds on that server.]
+- Drawing Management [Button that opens the "Drawing Management" menu]
+  - Drawing Management <h2 id="en-sm"></h2>
 
-![](https://cdn.modrinth.com/data/cached_images/2f1290927cfebba3f5c36fe147e4c7049765bd26.png)
-![](https://cdn.modrinth.com/data/cached_images/5dbdd2097006f8089c3788d7b9cc63b3d268b29f.png)
+<h2 id="en-htdakb"></h2>
 
-**3) Maximum (solid fill)**
+## 4. How to Draw and Keyboard Shortcuts
 
-![](https://cdn.modrinth.com/data/cached_images/10853219acbbb052d0c3d058932208d4d91461ef.png)
-![](https://cdn.modrinth.com/data/cached_images/e2c31d0d1ca4998c3ace7b989b1ba36370b07134.png)
-
-<h3 id="en-beams"></h3>
-
-### 3.2. Light Beams
-
-This setting can be toggled ON/OFF.
-
-When enabled, a translucent beam appears at the location of each painted block and extends upwards. The configured opacity is ignored; only the selected color affects the beam.
-
-The beams are visible through clouds.
-
-![](https://cdn.modrinth.com/data/cached_images/08f96afd17fcbdaaaef65b5919023480e70d9748.png)
-![](https://cdn.modrinth.com/data/cached_images/6bb4f43b0f2652d23acff14bb86faa8e67e44ae7.png)
-
-<h3 id="en-beam-height"></h3>
-
-### 3.3. Light Beam Height
-
-![](https://cdn.modrinth.com/data/cached_images/e16c429d9219236ac22b8f8b9307f0ae27bb9fee.png)
-
-Determines how high the beams extend. You can select values between 64 and 512.
-
-Here is an example of what a beam looks like when set to a low height:
-
-![](https://cdn.modrinth.com/data/cached_images/7dfc4c29639e3537121f28611c80614d72bf2533.png)
-![](https://cdn.modrinth.com/data/cached_images/d76e835cecf53f57236ea0c69c171663178ac848_0.webp)
-
-<h3 id="en-render-distance"></h3>
-
-### 3.4. Render Distance
-
-This setting determines how far away from you (measured in chunks) painted blocks and light beams will be visible.
-
-Here is a comparison:
-
-**1) High render distance**
-
-![](https://cdn.modrinth.com/data/cached_images/d2f1b6913a8ea4c9d4d2d2d96e5b31c8712ee420.png)
-![](https://cdn.modrinth.com/data/cached_images/dee92e6ab4e9c7f9e0c598278f6fe1253f318476_0.webp)
-
-**2) Low render distance**
-
-![](https://cdn.modrinth.com/data/cached_images/c2c20edb5fa19575478ca4e03a20922113fdcf60.png)
-![](https://cdn.modrinth.com/data/cached_images/af472a601b52896a8d750ca1526d43e928a15417_0.webp)
-
-<h3 id="en-controls"></h3>
-
-## 4. How to draw
-To interact with the map, select the **Pencil** tool and then use one of the following actions:
+To interact with the map, select the **Pencil** tool and use the following controls:
 
 - **LMB:** Hold to draw.
-- **RMB:** Hold to erase what you have drawn.
-- **CTRL + mouse wheel:** Changes the pencil's thickness. You can see its radius around the cursor while holding CTRL.
+- **RMB:** Hold to erase your drawings.
+- **CTRL + Mouse Wheel:** Change the brush size. While holding CTRL, the brush radius will be displayed around your cursor.
 
-You cannot draw while the palette is open. This may change in future updates.
+You can also use CTRL + Mouse Wheel while holding the required item in your hand (to find out which hand is required, see "In-Game Tools">"Help").
 
-To resume drawing, simply click the pencil icon again.
-
-<h3 id="en-important"></h3>
+<h2 id="en-imp"></h2>
 
 ## 5. Important Information
 
-The mod may contain bugs and other issues. If you encounter any, please report them in the **Issues** tab on my GitHub page.
+This mod is not affiliated with the developer of Xaero in any way! It is simply an addon for his mod!
 
-This mod is in no way affiliated with the developer Xaero! It is merely an add-on for his mod!
+The mod may contain bugs and other issues. If you encounter a problem, please report it in the **Issues** tab on my GitHub page.
 
-[Back to top](#startofpage)
-
----
+I am not very active, so it may take me a while to respond to your messages.
